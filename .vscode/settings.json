@@ -1,0 +1,12 @@
+{
+    "folder-color.pathColors": [
+        {
+            "folderPath": "nery_world/lib/ArquivosEssenciais/",
+            "color": "foldercolorizer.color_5f87d7"
+        },
+        {
+            "folderPath": "nery_world/lib/Firebase/",
+            "color": "foldercolorizer.color_ff8700"
+        }
+    ]
+}

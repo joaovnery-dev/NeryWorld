@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "117880570253",
+    "project_id": "neryworld-3af3c",
+    "storage_bucket": "neryworld-3af3c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:117880570253:android:4065820eef2d4366c4bdc4",
+        "android_client_info": {
+          "package_name": "com.example.nery_world"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "117880570253-rspu1qgimel3g01hos6ritui75lj58ps.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3VW2MIpturbHy47ibvHNPkwsio9xnzZc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "117880570253-rspu1qgimel3g01hos6ritui75lj58ps.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
