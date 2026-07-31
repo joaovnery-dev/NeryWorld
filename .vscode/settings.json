@@ -7,6 +7,10 @@
         {
             "folderPath": "nery_world/lib/Firebase/",
             "color": "foldercolorizer.color_ff8700"
+        },
+        {
+            "folderPath": "nery_world/lib/favAndHist/",
+            "color": "foldercolorizer.color_87ffff"
         }
     ]
 }
