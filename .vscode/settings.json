@@ -11,6 +11,23 @@
         {
             "folderPath": "nery_world/lib/favAndHist/",
             "color": "foldercolorizer.color_87ffff"
+        },
+        {
+            "folderPath": "nery_world/lib/Telas/",
+            "isFolderOnly": true,
+            "color": "foldercolorizer.color_af0000"
+        },
+        {
+            "filePath": "nery_world/lib/main.dart",
+            "color": "foldercolorizer.color_870000"
+        },
+        {
+            "filePath": "nery_world/lib/firebase_options.dart",
+            "color": "foldercolorizer.color_870000"
+        },
+        {
+            "folderPath": "nery_world/lib/Reutilizaveis/",
+            "color": "foldercolorizer.color_ff0087"
         }
     ]
 }
