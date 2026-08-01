@@ -5,21 +5,13 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "nery_world",
-            "request": "launch",
-            "type": "dart"
-        },
-        {
-            "name": "nery_world (profile mode)",
+            "name": "nery_world (Web - Brave)",
             "request": "launch",
             "type": "dart",
-            "flutterMode": "profile"
-        },
-        {
-            "name": "nery_world (release mode)",
-            "request": "launch",
-            "type": "dart",
-            "flutterMode": "release"
+            "deviceId": "chrome",
+            "env": {
+                "CHROME_EXECUTABLE": "/usr/bin/brave-browser"
+            }
         }
     ]
 }

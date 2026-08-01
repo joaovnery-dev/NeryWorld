@@ -28,6 +28,10 @@
         {
             "folderPath": "nery_world/lib/Reutilizaveis/",
             "color": "foldercolorizer.color_ff0087"
+        },
+        {
+            "folderPath": "nery_world/lib/Imagens/",
+            "color": "foldercolorizer.color_8787d7"
         }
     ]
 }
