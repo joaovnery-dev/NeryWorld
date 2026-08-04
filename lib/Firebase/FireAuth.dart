@@ -16,6 +16,7 @@ class AuthService {
           return 'Senha incorreta';
         case 'invalid-email':
           return 'Email inválido';
+
         default:
           return 'Erro desconhecido: ${e.message}';
       }
