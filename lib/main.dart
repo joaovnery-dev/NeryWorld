@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
+import 'package:nery_world/Telas/Home.dart';
 import 'package:nery_world/Telas/Login.dart';
 // Importe as opções geradas pelo CLI
 import 'firebase_options.dart';
@@ -22,6 +23,6 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(debugShowCheckedModeBanner: false, home: Login());
+    return MaterialApp(debugShowCheckedModeBanner: false, home: Home());
   }
 }

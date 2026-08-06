@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:nery_world/Firebase/FireAuth.dart';
 import 'package:nery_world/Reutilizaveis/TextField.dart';
 import 'package:nery_world/Reutilizaveis/botao.dart';
+import 'package:nery_world/Telas/Home.dart';
 
 class Registro extends StatefulWidget {
   const Registro({super.key});
@@ -85,7 +86,10 @@ class _RegistroState extends State<Registro> {
                     ),
                   );
                   Future.delayed(Duration(seconds: 2), () {
-                    Navigator.pushReplacementNamed(context, '/home');
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(builder: (context) => Home()),
+                    );
                   });
                 } else {
                   // Exibir mensagem de erro

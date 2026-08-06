@@ -4,6 +4,7 @@ class AuthService {
   final FirebaseAuth fire =
       FirebaseAuth.instance; //instanciei meu firebase auth
 
+  Stream<User?> get userChanges => fire.authStateChanges();
   Future<String?> login(String email, String password) async {
     try {
       await fire.signInWithEmailAndPassword(email: email, password: password);
@@ -29,7 +30,7 @@ class AuthService {
         email: email,
         password: password,
       );
-      fire.currentUser?.updateDisplayName(name);
+      await fire.currentUser?.updateDisplayName(name);
       return null;
     } on FirebaseAuthException catch (e) {
       switch (e.code) {

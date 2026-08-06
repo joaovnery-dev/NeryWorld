@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:nery_world/Reutilizaveis/TextField.dart';
 import 'package:nery_world/Firebase/FireAuth.dart';
 import 'package:nery_world/Reutilizaveis/botao.dart';
+import 'package:nery_world/Telas/Home.dart';
 import 'package:nery_world/Telas/TelaRegistro.dart';
 
 class Login extends StatefulWidget {
@@ -50,7 +51,10 @@ class LoginState extends State<Login> {
                   );
                   if (resultado == null) {
                     // Login bem-sucedido, redirecionar para a tela principal
-                    Navigator.pushReplacementNamed(context, '/home');
+                    await Navigator.push(
+                      context,
+                      MaterialPageRoute(builder: (context) => Home()),
+                    );
                   } else {
                     // Exibir mensagem de erro
                     showDialog(
