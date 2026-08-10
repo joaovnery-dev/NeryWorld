@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:nery_world/Firebase/FireAuth.dart';
+import 'package:nery_world/Reutilizaveis/botao.dart';
+import 'package:nery_world/Telas/Mapa.dart';
 
 class Home extends StatefulWidget {
   const Home({super.key});
@@ -33,6 +35,28 @@ class _HomeState extends State<Home> {
                     fontSize: 24.0,
                     fontWeight: FontWeight.bold,
                   ),
+                ),
+
+                SizedBox(height: 40),
+                Text(
+                  "Deseja ver sua localização no mapa?",
+                  style: TextStyle(fontSize: 30, color: Colors.white),
+                ),
+                Text(
+                  "  Clique no botão a baixo  ",
+                  style: TextStyle(fontSize: 30, color: Colors.white),
+                ),
+
+                Botao(
+                  apertar: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(builder: (context) => Mapa()),
+                    );
+                  },
+                  corBotao: Colors.white,
+                  cordotexto: Colors.black,
+                  texto: "Ver mapa",
                 ),
               ],
             ),
